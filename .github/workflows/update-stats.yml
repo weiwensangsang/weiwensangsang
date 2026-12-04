@@ -51,9 +51,9 @@ jobs:
 
           block = "\n".join([
               "<!-- PR_STATS:START -->",
+              f'- **mathlib4**: [{mathlib} merged PRs](https://github.com/leanprover-community/mathlib4/pulls?q=is%3Apr+is%3Aclosed+%22Merged+by+Bors%22+in%3Atitle+author%3A{USER}) · [all PRs](https://github.com/leanprover-community/mathlib4/pulls?q=is%3Apr+author%3A{USER})',
               f"- **riemann-hypothesis**: [{rh} merged PRs](https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+is%3Amerged+author%3A{USER}) — proof cleanup, refactoring, and TauCeti migration",
               f'- **TauCeti**: [{tau} merged PRs](https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr+is%3Aclosed+%22Merged+by+Bors%22+in%3Atitle+author%3A{USER}) — primary contributor to Local GLₙ (Hall algebra & Iwahori–Hecke) modules',
-              f'- **mathlib4**: [{mathlib} merged PRs](https://github.com/leanprover-community/mathlib4/pulls?q=is%3Apr+is%3Aclosed+%22Merged+by+Bors%22+in%3Atitle+author%3A{USER}) · [all PRs](https://github.com/leanprover-community/mathlib4/pulls?q=is%3Apr+author%3A{USER})',
               "<!-- PR_STATS:END -->",
           ])
 
