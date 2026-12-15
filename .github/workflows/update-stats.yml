@@ -45,15 +45,22 @@ jobs:
                   raise RuntimeError(f"Unexpected response for {query!r}: {data!r}")
               return n
 
+          def fmt_prs(n: int) -> str:
+              if n < 10:
+                  return str(n)
+              if n < 100:
+                  return f"{(n // 10) * 10}+"
+              return f"{(n // 100) * 100}+"
+
           rh = count(f"repo:leanprover-community/riemann-hypothesis is:pr is:merged author:{USER}")
           tau = count(f'repo:TauCetiProject/TauCeti is:pr is:closed "Merged by Bors" in:title author:{USER}')
           mathlib = count(f'repo:leanprover-community/mathlib4 is:pr is:closed "Merged by Bors" in:title author:{USER}')
 
           block = "\n".join([
               "<!-- PR_STATS:START -->",
-              f'- **[mathlib4](https://github.com/leanprover-community/mathlib4)** — Official Contributor · [**{mathlib} PRs**](https://github.com/leanprover-community/mathlib4/pulls?q=is%3Apr+is%3Aclosed+%22Merged+by+Bors%22+in%3Atitle+author%3A{USER})',
-              f'- **[TauCeti](https://github.com/TauCetiProject/TauCeti)** — Roadmap Reviewer · **1 book complete, 21 layers done** · [**{tau} PRs**](https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr+is%3Aclosed+%22Merged+by+Bors%22+in%3Atitle+author%3A{USER})',
-              f"- **[riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis)** — **-4,346 / -41,106** lines cut (**10.6%**, **#5**) · [**{rh} PRs**](https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+is%3Amerged+author%3A{USER})",
+              f'- **[mathlib4](https://github.com/leanprover-community/mathlib4)** — Official Contributor · [**{fmt_prs(mathlib)} PRs**](https://github.com/leanprover-community/mathlib4/pulls?q=is%3Apr+is%3Aclosed+%22Merged+by+Bors%22+in%3Atitle+author%3A{USER})',
+              f'- **[TauCeti](https://github.com/TauCetiProject/TauCeti)** — Roadmap Reviewer · **1 book complete, 21 layers done** · [**{fmt_prs(tau)} PRs**](https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr+is%3Aclosed+%22Merged+by+Bors%22+in%3Atitle+author%3A{USER})',
+              f"- **[riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis)** — **-4,346 / -41,106** lines cut (**10.6%**, **#5**) · [**{fmt_prs(rh)} PRs**](https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+is%3Amerged+author%3A{USER})",
               "<!-- PR_STATS:END -->",
           ])
 
