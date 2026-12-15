@@ -62,8 +62,8 @@ jobs:
               "| Project | Role | Merged PRs | Highlights |",
               "|---|---|---|---|",
               f'| **[TauCeti](https://github.com/TauCetiProject/TauCeti)** | **Roadmap Reviewer** | [**{tau}**](https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr+is%3Aclosed+%22Merged+by+Bors%22+in%3Atitle+author%3A{USER}) | **1 entire research book 100% formalized** (`Kisin/Crys`, 7/7 layers) & **21 roadmap layers completed** across 5 ShortGRH books — every proof compiler-verified in Lean 4 |',
-              f"| **[Riemann Hypothesis](https://github.com/leanprover-community/riemann-hypothesis)** | Contributor | [**{rh}**](https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+is%3Amerged+author%3A{USER}) | Proof cleanup, large-scale refactoring, and upstream library migration for the Lean 4 RH project |",
-              f'| **[Mathlib4](https://github.com/leanprover-community/mathlib4)** | Contributor | [**{mathlib}**](https://github.com/leanprover-community/mathlib4/pulls?q=is%3Apr+is%3Aclosed+%22Merged+by+Bors%22+in%3Atitle+author%3A{USER}) ([all](https://github.com/leanprover-community/mathlib4/pulls?q=is%3Apr+author%3A{USER})) | Direct contributions to Lean 4\'s core mathematical library |',
+              f"| **[Riemann Hypothesis](https://github.com/leanprover-community/riemann-hypothesis)** | — | [**{rh}**](https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+is%3Amerged+author%3A{USER}) | Proof cleanup, large-scale refactoring, and upstream library migration for the Lean 4 RH project |",
+              f'| **[Mathlib4](https://github.com/leanprover-community/mathlib4)** | **Official Contributor** | [**{mathlib}**](https://github.com/leanprover-community/mathlib4/pulls?q=is%3Apr+is%3Aclosed+%22Merged+by+Bors%22+in%3Atitle+author%3A{USER}) ([all](https://github.com/leanprover-community/mathlib4/pulls?q=is%3Apr+author%3A{USER})) | Direct contributions to Lean 4\'s core mathematical library |',
               "<!-- PR_STATS:END -->",
           ])
 
