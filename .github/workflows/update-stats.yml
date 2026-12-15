@@ -59,7 +59,7 @@ jobs:
           block = "\n".join([
               "<!-- PR_STATS:START -->",
               f'- **[mathlib4](https://github.com/leanprover-community/mathlib4)** — Official Contributor · [**{fmt_prs(mathlib)} PRs**](https://github.com/leanprover-community/mathlib4/pulls?q=is%3Apr+is%3Aclosed+%22Merged+by+Bors%22+in%3Atitle+author%3A{USER})',
-              f'- **[TauCeti](https://github.com/TauCetiProject/TauCeti)** — Roadmap Reviewer · **1 book complete, 21 layers done** · [**{fmt_prs(tau)} PRs**](https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr+is%3Aclosed+%22Merged+by+Bors%22+in%3Atitle+author%3A{USER})',
+              f'- **[TauCeti](https://github.com/TauCetiProject/TauCeti)** — Roadmap Reviewer · **1 book complete, 20+ layers done** · [**{fmt_prs(tau)} PRs**](https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr+is%3Aclosed+%22Merged+by+Bors%22+in%3Atitle+author%3A{USER})',
               f"- **[riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis)** — Peak **#1** · [**{fmt_prs(rh)} PRs**](https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+is%3Amerged+author%3A{USER})",
               "<!-- PR_STATS:END -->",
           ])
